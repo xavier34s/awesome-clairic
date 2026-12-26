@@ -141,6 +141,18 @@
       "added": "2026-10-26",
       "created": "2026-10-25",
       "pushed": "2026-10-25"
+    },
+    {
+      "name": "paladin",
+      "repo": "overbringlabs/paladin",
+      "site": "https://overbring.com/open-source/paladin",
+      "description": "A standalone llama.cpp-based runtime for Cloudflare's clairic-flash: serves the full /v1/extraction API natively. Typed extraction, generative reasoning, images/documents/PDFs, on CUDA, Vulkan, or CPU. Open weights, no Python required.",
+      "category": "selfhost",
+      "language": "C++",
+      "stars": 0,
+      "added": "2026-12-26",
+      "created": "2026-12-20",
+      "pushed": "2026-12-25"
     }
   ]
 }
